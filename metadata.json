@@ -1,0 +1,6 @@
+{
+  "name": "ResQ AI",
+  "description": "An AI-Powered Productivity Companion that prevents missed deadlines, reduces procrastination, and breaks down complex tasks into realistic schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
